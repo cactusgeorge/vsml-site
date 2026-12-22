@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="258.219" height="195.257" viewBox="0 0 258.219 195.257" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="11">
+<path d="M257.091 1.12839V194.128H121.205V69.5055L55.4127 111.69L2.09056 77.5012L121.205 1.12839H257.091Z" fill="white"/>
+<mask id="stroke0_0_119" maskUnits="userSpaceOnUse" x="-0.909436" y="-0.871612" width="260" height="197" fill="black">
+<rect fill="white" x="-0.909436" y="-0.871612" width="260" height="197"/>
+<path d="M257.091 1.12839V194.128H121.205V69.5055L55.4127 111.69L2.09056 77.5012L121.205 1.12839H257.091Z"/>
+</mask>
+<path d="M257.091 1.12839V194.128H121.205V69.5055L55.4127 111.69L2.09056 77.5012L121.205 1.12839H257.091Z" stroke-width="2.25678" stroke="url(#paint0_linear_0_119)" mask="url(#stroke0_0_119)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_119" x1="129.591" y1="1.12839" x2="129.591" y2="194.128" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E65621"/>
+<stop offset="0.5" stop-color="#7A44A0"/>
+<stop offset="1" stop-color="#5AD7FF"/>
+</linearGradient>
+</defs>
+</svg>

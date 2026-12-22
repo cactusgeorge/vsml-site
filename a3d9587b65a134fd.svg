@@ -1,0 +1,18 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="258.245" height="195.257" viewBox="0 0 258.245 195.257" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="41">
+<use xlink:href="#stroke0_0_18" fill="white"/>
+<mask id="stroke1_0_18" maskUnits="userSpaceOnUse" x="-0.88343" y="-0.871612" width="260" height="197" fill="black">
+<rect fill="white" x="-0.88343" y="-0.871612" width="260" height="197"/>
+<use xlink:href="#stroke0_0_18"/>
+</mask>
+<path d="M257.117 111.414V166.557H242.334V194.128H183.943V166.557H2.11657L113.171 1.12839H185.606L111.508 111.414H183.943V56.2712H242.334V111.414H257.117Z" stroke-width="2.25678" stroke="url(#paint0_linear_0_18)" mask="url(#stroke1_0_18)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_18" x1="129.617" y1="1.12839" x2="129.617" y2="194.128" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E65621"/>
+<stop offset="0.5" stop-color="#7A44A0"/>
+<stop offset="1" stop-color="#5AD7FF"/>
+</linearGradient>
+<path id="stroke0_0_18" d="M257.117 111.414V166.557H242.334V194.128H183.943V166.557H2.11657L113.171 1.12839H185.606L111.508 111.414H183.943V56.2712H242.334V111.414H257.117Z"/>
+</defs>
+</svg>

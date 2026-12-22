@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="803.628" height="640.779" viewBox="0 0 803.628 640.779" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Shine &#208;&#152;&#208;&#178;&#208;&#176;&#208;&#189; " filter="url(#filter0_f_0_98)">
+<path id="Vector" d="M176.742 319.364C134.131 251.792 178.211 173.469 248.739 161.183C317.798 150.433 357.47 216.47 420.652 216.47C507.343 216.47 570.524 162.719 623.421 241.042C691.01 343.936 571.994 391.544 516.159 402.294C435.345 419.187 416.244 497.51 332.492 477.545C251.678 460.652 239.923 413.044 176.742 319.364Z" fill="#E65621"/>
+</g>
+<defs>
+<filter id="filter0_f_0_98" x="6.10321e-06" y="-5.48214e-08" width="803.628" height="640.779" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="80" result="effect1_foregroundBlur_0_98"/>
+</filter>
+</defs>
+</svg>
